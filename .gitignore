@@ -1,0 +1,9 @@
+node_modules/
+cdk.out/
+dist/
+*.js
+*.d.ts
+*.js.map
+!vitest.config.ts
+!jest.config.js
+.vitest/

@@ -1,0 +1,14 @@
+{
+  "app": "npx tsx bin/app.ts",
+  "context": {
+    "ouIds": {
+      "Available": "ou-2laj-oihxgbtr",
+      "Active": "ou-2laj-sre4rnjs",
+      "Frozen": "ou-2laj-jpffue7g",
+      "CleanUp": "ou-2laj-x3o8lbk8",
+      "Quarantine": "ou-2laj-mmagoake",
+      "Entry": "ou-2laj-2by9v0sr",
+      "Exit": "ou-2laj-s1t02mrz"
+    }
+  }
+}
